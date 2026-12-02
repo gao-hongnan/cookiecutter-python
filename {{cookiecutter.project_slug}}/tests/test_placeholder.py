@@ -1,14 +1,16 @@
 """Placeholder tests demonstrating the test infrastructure."""
 
+from importlib.metadata import version
+
 import pytest
 from pytest_mock import MockFixture
 
 
 def test_import_package() -> None:
-    """Verify the package can be imported and exposes its version."""
-    import {{ cookiecutter.package_name }}
+    """Verify the package exposes the installed distribution version."""
+    from {{ cookiecutter.package_name }} import __version__
 
-    assert {{ cookiecutter.package_name }}.__version__
+    assert __version__ == version("{{ cookiecutter.project_slug }}")
 
 
 def test_with_fixture(sample_fixture: dict[str, str]) -> None:
