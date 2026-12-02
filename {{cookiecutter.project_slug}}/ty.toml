@@ -1,5 +1,5 @@
 # ==============================================================================
-# ty - Astral's fast type checker (experimental)
+# ty - Astral's fast type checker
 # https://docs.astral.sh/ty/
 # ==============================================================================
 [environment]
@@ -26,8 +26,8 @@ unresolved-reference = "error"
 possibly-unresolved-reference = "error"
 invalid-assignment = "error"
 invalid-argument-type = "error"
-invalid-return-type = "error"
-call-non-callable = "error"
+invalid-explicit-return = "error"
+not-callable = "error"
 missing-argument = "error"
 too-many-positional-arguments = "error"
 unknown-argument = "error"

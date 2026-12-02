@@ -110,7 +110,7 @@ This project uses four type checkers in strict mode for maximum type safety:
 | ------- | -------------------------- | ----------------------------------- | ----------------------------------------------- |
 | mypy    | Python Software Foundation | Mature ecosystem, industry standard | First-party support, extensive plugin ecosystem |
 | pyright | Microsoft                  | Fast, excellent async support       | Best-in-class inference, strictest by default   |
-| ty      | Astral (uv/ruff)           | Ultra-fast, experimental            | New, but improving rapidly                      |
+| ty      | Astral (uv/ruff)           | Fast incremental type checking      | Stable since 1.0                                |
 | pyrefly | Meta (Facebook)            | Fast, different error detection     | Good for catching edge cases others miss        |
 
 **Note**: For most projects, 1-2 type checkers are sufficient. This template includes all four for demonstration of comprehensive type checking. You can remove any in `make typecheck` if not needed.
